@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 70" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="acMarkGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d6b39"/>
+      <stop offset="100%" stop-color="#4e9f3d"/>
+    </linearGradient>
+    <linearGradient id="acMarkGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8cc63f"/>
+      <stop offset="100%" stop-color="#d8b538"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(4, 3)">
+    <g fill="#26292e">
+      <path d="M38 35 L36.4 6 C37.2 2.5 38.8 2.5 39.6 6 Z"/>
+      <path d="M34.5 37 L27.5 11.5 C27.8 9.2 29.2 8.8 30.3 10.9 Z"/>
+      <path d="M41.5 37 L48.5 11.5 C48.2 9.2 46.8 8.8 45.7 10.9 Z"/>
+      <path d="M31.2 39.5 L19.8 19.5 C19.9 17.5 21.1 16.9 22.4 18.6 Z"/>
+      <path d="M44.8 39.5 L56.2 19.5 C56.1 17.5 54.9 16.9 53.6 18.6 Z"/>
+      <path d="M28.5 42.5 L13.8 29 C13.8 27.4 14.8 26.8 16.2 27.9 Z"/>
+      <path d="M47.5 42.5 L62.2 29 C62.2 27.4 61.2 26.8 59.8 27.9 Z"/>
+    </g>
+    <path d="M38 56 C27 48 14 45 4 46 L7 39 C18 39 29 42 38 49 Z" fill="url(#acMarkGreen)"/>
+    <path d="M38 56 C49 48 62 45 72 46 L69 39 C58 39 47 42 38 49 Z" fill="url(#acMarkGreen)"/>
+    <path d="M38 61 C26 52 13 50 2 52 L4 47.5 C15 46.5 27 49 38 57.5 C49 49 61 46.5 72 47.5 L74 52 C63 50 50 52 38 61 Z" fill="url(#acMarkGold)"/>
+  </g>
+</svg>
